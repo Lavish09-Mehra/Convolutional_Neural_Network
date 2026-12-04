@@ -16,7 +16,7 @@ The CNN achieves the best accuracy because convolutional layers learn local spat
 
 ## Dataset
 
-- **Source:** [Kaggle — Digit Recognizer](https://www.kaggle.com/c/digit-recognizer)
+- **Source:** [Kaggle — MNIST Deep Neural Network](https://www.kaggle.com/code/prashant111/mnist-deep-neural-network-with-keras)
 - **`train.csv`** — 42,000 labeled images (28×28 grayscale pixels + `label`)
 - **`test.csv`** — 28,000 unlabeled images for prediction
 - **Classes:** 10 (digits 0–9)
